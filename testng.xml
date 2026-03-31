@@ -1,0 +1,14 @@
+<?xml-model href=""?>
+<suite name="PlaywrightSuite" parallel = "classes" thread-count ="2">
+	<test name="Smoke test">
+		<classes>
+			<class name="com.learning.tests.FirstTest"/>
+			<class name="com.learning.tests.LoginTest"/>
+		</classes>
+	</test>
+<!--	<test name="Regression test">
+		<classes>
+			<class name="com.learning.tests.LoginTest"/>
+		</classes>
+	</test>-->
+</suite>
